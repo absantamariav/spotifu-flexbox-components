@@ -17,6 +17,33 @@
 </head>
 
 <body class="body">
+    <div class="playerControls">
+        <div class="playerControls-buttons">
+            <button class="buttonIcon" aria-label="Anterior" title="Anterior">
+                <i class="icon-prev" aria-hidden="true"></i>
+            </button>
+            <button class="buttonIcon is-white" aria-label="Reproducir" title="Reproducir">
+                <i class="icon-play" aria-hidden="true"></i>
+            </button>
+            <button class="buttonIcon" aria-label="Siguiente" title="Siguiente">
+                <i class="icon-next" aria-hidden="true"></i>
+            </button>
+        </div>
+        <div class="playerPlayback">
+            <span class="playerPlayback-progressTime">0:40</span>
+            <div class="playerPlayback-slider">
+                <div class="slider">
+                    <div class="slider-progress">
+                        <button class="slider-button" aria-label="Controlar el progreso de la reproducción"></button>
+                    </div>
+                </div>
+            </div>
+            <span class="playerPlayback-progressTime">2:16</span>
+        </div>
+    </div>
+    <div class="playerVolumen">
+        <i class="icon-volumeUp"></i>
+    </div>
     <div class="sidebar">
         <header class="logo" class="logo">
             <a href="/">
@@ -125,12 +152,6 @@
             </ul>
         </nav>
     </div>
-    <button class="buttonIcon is-white" aria-label="Reproducir" title="Reproducir">
-        <i class="icon-play" aria-hidden="true"></i>
-    </button>
-    <button class="buttonIcon is-primary" aria-label="Reproducir" title="Reproducir">
-        <i class="icon-play" aria-hidden="true"></i>
-    </button>
 </body>
 
 </html>
