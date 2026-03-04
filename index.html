@@ -6,71 +6,131 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Spotifu</title>
     <link rel="stylesheet" href="./css/index.css">
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="Reproductor de música online">
+    <link rel="icon" href="./images/spotifu.ico" type="image/x-icon">
+    <meta property="og:url" content="https://github.com">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Spotifu">
+    <meta property="og:description" content="Reproductor de música alegre">
+    <meta property="og:image" content="https://github.com/images/spotifu.">
 </head>
 
 <body class="body">
-    <header class="logo" class="logo">
-        <a href="/">
-            <img class="logo-image" src="./images/spotifu-logo.png" width="112" height="32" alt="Logo de Spotifu">
-        </a>
-    </header>
-    <nav class="list" aria-labelledby="library-navigation">
-        <h2 class="list-title" id="library-navigation">tu biblioteca</h2>
-        <ul class="list-content">
-            <li class="list-item">
-                <a class="link" href="#">Creada para ti</a>
-            </li>
-            <li class="list-item">
-                <a class="link" href="#">Escuchado Recientemente</a>
-            </li>
-            <li class="list-item">
-                <a class="link" href="#">Tus Me Gusta</a>
-            </li>
-        </ul>
-    </nav>
-    <nav class="list" aria-labelledby="playlist-navigation">
-        <h2 class="list-title" id="playlist-navigation">Playlist</h2>
-        <ul class="list-content">
-            <li class="list-item">
-                <a class="link" href="#">Lo mejor de lo mejor</a>
-            </li>
-            <li class="list-item">
-                <a class="link" href="#">Naruto al 100% para programar</a>
-            </li>
-            <li class="list-item">
-                <a class="link" href="#">Para cantar en la ducha</a>
-            </li>
-            <li class="list-item">
-                <a class="link" href="#">Sin parar</a>
-            </li>
-            <li class="list-item">
-                <a class="link" href="#">Naruto openings</a>
-            </li>
-            <li class="list-item">
-                <a class="link" href="#">Boku no pico</a>
-            </li>
-            <li class="list-item">
-                <a class="link" href="#">This is Pokémon</a>
-            </li>
-            <li class="list-item">
-                <a class="link" href="#">Más populares de la semana para ti que eres un pro</a>
-            </li>
-            <li class="list-item">
-                <a class="link" href="#">Mis pistas de Shazam</a>
-            </li>
-            <li class="list-item">
-                <a class="link" href="#">Audio Library</a>
-            </li>
-        </ul>
-    </nav>
-    <div>
-        <button class="buttonIcon is-white" aria-label="Reproducir" title="Reproducir">
-            <i class="icon-play" aria-hidden="true"></i>
-        </button>
-        <button class="buttonIcon is-primary" aria-label="Reproducir" title="Reproducir">
-            <i class="icon-play" aria-hidden="true"></i>
-        </button>
+    <div class="sidebar">
+        <header class="logo" class="logo">
+            <a href="/">
+                <img class="logo-image" src="./images/spotifu-logo.png" width="112" height="32" alt="Logo de Spotifu">
+            </a>
+        </header>
+        <nav class="menu" aria-label="Principal">
+            <ul class="menu-list">
+                <li class="menuItem is-active">
+                    <a class="link" href="/" aria-current="page">
+                        <i class="icon-home" aria-hidden="true"></i>
+                        <span>Inicio</span>
+                    </a>
+                </li>
+                <li class="menuItem">
+                    <a class="link" href="">
+                        <i class="icon-search" aria-hidden="true"></i>
+                        <span>Buscar</span>
+                    </a>
+                </li>
+                <li class="menuItem">
+                    <a class="link" href="">
+                        <i class="icon-creditCard" aria-hidden="true"></i>
+                        <span>Premium</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        <nav class="list" aria-labelledby="library-navigation">
+            <h2 class="list-title" id="library-navigation">tu biblioteca</h2>
+            <ul class="list-content">
+                <li class="list-item">
+                    <a class="link" href="#">Creada para ti</a>
+                </li>
+                <li class="list-item">
+                    <a class="link" href="#">Escuchado Recientemente</a>
+                </li>
+                <li class="list-item">
+                    <a class="link" href="#">Tus Me Gusta</a>
+                </li>
+            </ul>
+        </nav>
+        <nav class="list" aria-labelledby="playlist-navigation">
+            <h2 class="list-title" id="playlist-navigation">Playlist</h2>
+            <ul class="list-content">
+                <li class="list-item">
+                    <span class="ellipsis">
+                        <a class="link" href="#">Lo mejor de lo mejor</a>
+                    </span>
+                </li>
+                <li class="list-item">
+                    <span class="ellipsis">
+                        <a class="link" href="#">Naruto al 100% para programar</a>
+                    </span>
+                </li>
+                <li class="list-item">
+                    <span class="ellipsis">
+                        <a class="link" href="#">Para cantar en la ducha</a>
+                    </span>
+                </li>
+                <li class="list-item">
+                    <span class="ellipsis">
+                        <a class="link" href="#">Sin parar</a>
+                    </span>
+                </li>
+                <li class="list-item">
+                    <span class="ellipsis">
+                        <a class="link" href="#">Naruto openings</a>
+                    </span>
+                </li>
+                <li class="list-item">
+                    <span class="ellipsis">
+                        <a class="link" href="#">Boku no pico</a>
+                    </span>
+                </li>
+                <li class="list-item">
+                    <span class="ellipsis">
+                        <a class="link" href="#">This is Pokémon</a>
+                    </span>
+                </li>
+                <li class="list-item">
+                    <span class="ellipsis">
+                        <a class="link" href="#">Más populares de la semana para ti que eres un pro</a>
+                    </span>
+                </li>
+                <li class="list-item">
+                    <span class="ellipsis">
+                        <a class="link" href="#">Mis pistas de Shazam</a>
+                    </span>
+                </li>
+                <li class="list-item">
+                    <span class="ellipsis">
+                        <a class="link" href="#">Audio Library</a>
+                    </span>
+                </li>
+                <li class="list-item">
+                    <span class="ellipsis">
+                        <a class="link" href="#">Amor y otras</a>
+                    </span>
+                </li>
+                <li class="list-item">
+                    <span class="ellipsis">
+                        <a class="link" href="#">Latin</a>
+                    </span>
+                </li>
+            </ul>
+        </nav>
     </div>
+    <button class="buttonIcon is-white" aria-label="Reproducir" title="Reproducir">
+        <i class="icon-play" aria-hidden="true"></i>
+    </button>
+    <button class="buttonIcon is-primary" aria-label="Reproducir" title="Reproducir">
+        <i class="icon-play" aria-hidden="true"></i>
+    </button>
 </body>
 
 </html>
