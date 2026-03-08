@@ -3,6 +3,7 @@
 @import './navigation.css';
 @import './header.css';
 @import './sticky.css';
+@import './user-widget.css';
 
 .page {
     padding-inline-start: 2rem;
