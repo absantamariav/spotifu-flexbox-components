@@ -7,6 +7,14 @@
     gap: 1rem;
 }
 
+.playlistList-container a {
+    text-decoration: none;
+}
+
+.playlistList-container a:visited {
+    color: inherit;
+}
+
 .playlistList-top {
     padding-block-start: .4rem;
     padding-block-end: .4rem;

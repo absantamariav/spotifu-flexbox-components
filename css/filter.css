@@ -1,0 +1,31 @@
+.filter {
+    position: relative;
+    flex: 1;
+    margin-block-end: 1rem;
+}
+
+.filter i {
+    color: var(--gray10);
+    position: absolute;
+    top: 1rem;
+    left: .6rem;
+    transform: translate(0, -50%);
+}
+
+.filter input {
+    font: var(--baseFont);
+    color: var(--white);
+    background: none;
+    border: none;
+    block-size: 2rem;
+    inline-size: 20rem;
+    min-inline-size: 20rem;
+    padding-inline-start: 2rem;
+    border-radius: 1.25rem;
+
+}
+
+.filter input::-webkit-input-placeholder {
+    font: var(--baseFont);
+    color: var(--gray10);
+}

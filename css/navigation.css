@@ -9,6 +9,7 @@
     border: none;
     background: var(--gray60);
     color: var(--gray10);
+    cursor: pointer;
 }
 
 .navigation button:disabled {

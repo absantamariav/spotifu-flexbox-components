@@ -1,0 +1,41 @@
+.tableButton .buttonPlay {
+    border-radius: 50%;
+    inline-size: 1.5rem;
+    block-size: 1.5rem;
+    position: relative;
+    background: none;
+    border-style: solid;
+    border-color: var(--white);
+}
+
+.tableButton .icon-play {
+    position: absolute;
+    top: .25rem;
+    right: .2rem;
+    font-size: .8rem;
+    color: var(--white);
+    cursor: pointer;
+}
+
+.tableButton .buttonPlay:active {
+    transform: scale(.95);
+}
+
+.tableButton .buttonHeart {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.tableButton .icon-heart {
+    font-size: 1.125rem;
+    color: var(--white);
+}
+
+.tableButton .buttonHeart:active {
+    transform: scale(.95);
+}
+
+.tableButton .icon-heart:hover {
+    color: var(--primary);
+}

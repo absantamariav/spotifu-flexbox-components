@@ -5,6 +5,7 @@
     overflow: hidden;
     background: rgba(255, 255, 255, .1);
     flex-shrink: 0;
+    position: relative;
 }
 
 .playlistB:hover,
@@ -29,6 +30,7 @@
     color: var(--white);
     font: var(--baseFontBold);
     margin: 0;
+    inline-size: 8rem;
 }
 
 .playlistB:hover .playlistB-control,
@@ -39,4 +41,6 @@
 .playlistB-control {
     opacity: 0;
     transition: .3s;
+    position: absolute;
+    right: .5rem;
 }

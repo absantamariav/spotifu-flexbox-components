@@ -1,0 +1,51 @@
+.playlistMixHugel-content {
+    inline-size: 100%;
+    height: auto;
+}
+
+.table {
+    width: 100%;
+}
+
+.table th {
+    font: var(--samll);
+    color: var(--gray10);
+    text-align: left;
+    block-size: 2.75rem;
+}
+
+.icon-calendar,
+.icon-clock {
+    font-size: 1.125rem;
+}
+
+.table td {
+    block-size: 2.75rem;
+    font: var(--baseFont);
+    color: var(--white);
+}
+
+.table td:nth-child(3) {
+    inline-size: 20.18rem;
+}
+
+.table td:nth-child(4),
+.table td:nth-child(5) {
+    inline-size: 17.125rem;
+}
+
+.table td:nth-child(6) {
+    inline-size: 5.75rem;
+}
+
+.table td:nth-child(7) {
+    inline-size: 3rem;
+}
+
+.table td:nth-child(1) {
+    inline-size: 2.75rem;
+}
+
+.table td:nth-child(2) {
+    inline-size: 2.375rem;
+}

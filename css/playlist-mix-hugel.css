@@ -1,0 +1,11 @@
+@import './hugel-header.css';
+@import './hugel-content.css';
+
+.playlistMixHugel {
+    inline-size: calc(100vw - var(--sidebarInlineSize) - 4.5rem);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-block-start: 4rem;
+    gap: 1rem;
+}
