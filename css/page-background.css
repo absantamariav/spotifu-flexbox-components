@@ -1,3 +1,6 @@
+@import './background-image.css';
+@import './background-color.css';
+
 .page-background {
     margin-inline-start: -2rem;
     min-inline-size: var(--minInlineSize);
@@ -5,14 +8,6 @@
     block-size: auto;
     position: absolute;
     z-index: -1;
-}
-
-.page-background img {
-    inline-size: 100%;
-    block-size: 100%;
-    object-fit: cover;
-    display: block;
-    opacity: .5;
 }
 
 .page-background::after {

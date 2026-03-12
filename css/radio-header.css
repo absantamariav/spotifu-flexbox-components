@@ -1,0 +1,28 @@
+.radioHeader {
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+    gap: 0.625rem;
+    min-inline-size: 40rem;
+    margin-block-end: 1.5rem;
+}
+
+.radioHeader-cover img {
+    vertical-align: middle;
+    inline-size: 14.5rem;
+    block-size: 14.5rem;
+}
+
+.radioHeader-details,
+.radioHeader-smallTitle {
+    font: var(--samll);
+    color: var(--white);
+}
+
+.radioHeader-highTitle {
+    font: var(--headline1);
+    color: var(--white);
+    margin: 0;
+    margin-block-start: 0.625rem;
+    margin-block-end: 0.625rem;
+}

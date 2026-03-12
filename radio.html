@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotifu/radio</title>
+    <link rel="stylesheet" href="./css/index.css">
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="Reproductor de música online">
+    <link rel="icon" href="./images/spotifu.ico" type="image/x-icon">
+    <meta property="og:url" content="https://absantamariav.github.io/spotifu-flexbox-components/radio.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Spotifu">
+    <meta property="og:description" content="Reproductor de música alegre">
+    <meta property="og:image" content="./images/hugel-mix.jpg">
+</head>
+
+<body class="body">
+    <div class="layout">
+        <div class="layout-block">
+            <div class="layout-sidebar">
+                <div class="sidebar">
+                    <header class="logo" class="logo">
+                        <a href="/">
+                            <img class="logo-image" src="./images/spotifu-logo.png" alt="Logo de Spotifu">
+                        </a>
+                    </header>
+                    <nav class="menu" aria-label="Principal">
+                        <ul class="menu-list">
+                            <li class="menuItem is-active">
+                                <a class="link" href="index.html" aria-current="page">
+                                    <i class="icon-home" aria-hidden="true"></i>
+                                    <span>Inicio</span>
+                                </a>
+                            </li>
+                            <li class="menuItem">
+                                <a class="link" href="index.html">
+                                    <i class="icon-search" aria-hidden="true"></i>
+                                    <span>Buscar</span>
+                                </a>
+                            </li>
+                            <li class="menuItem">
+                                <a class="link" href="index.html">
+                                    <i class="icon-creditCard" aria-hidden="true"></i>
+                                    <span>Premium</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                    <nav class="list" aria-labelledby="library-navigation">
+                        <h2 class="list-title" id="library-navigation">tu biblioteca</h2>
+                        <ul class="list-content">
+                            <li class="list-item">
+                                <a class="link" href="radio.html" title="Enlace a radio Qué rollito primavera">Creada
+                                    para ti</a>
+                            </li>
+                            <li class="list-item">
+                                <a class="link" href="radio.html" title="Enlace a radio Qué rollito primavera">Escuchado
+                                    Recientemente</a>
+                            </li>
+                            <li class="list-item">
+                                <a class="link" href="radio.html" title="Enlace a radio Qué rollito primavera">Tus Me
+                                    Gusta</a>
+                            </li>
+                        </ul>
+                    </nav>
+                    <nav class="list" aria-labelledby="playlist-navigation">
+                        <h2 class="list-title" id="playlist-navigation">Playlist</h2>
+                        <ul class="list-content">
+                            <li class="list-item">
+                                <span class="ellipsis">
+                                    <a class="link" href="./playlist-mix-hugel.html" title="Enlace a playlist Hugel">Lo
+                                        mejor de lo mejor</a>
+                                </span>
+                            </li>
+                            <li class="list-item">
+                                <span class="ellipsis">
+                                    <a class="link" href="./playlist-mix-hugel.html"
+                                        title="Enlace a playlist Hugel">Naruto al 100% para programar</a>
+                                </span>
+                            </li>
+                            <li class="list-item">
+                                <span class="ellipsis">
+                                    <a class="link" href="./playlist-mix-hugel.html"
+                                        title="Enlace a playlist Hugel">Para cantar en la ducha</a>
+                                </span>
+                            </li>
+                            <li class="list-item">
+                                <span class="ellipsis">
+                                    <a class="link" href="./playlist-mix-hugel.html" title="Enlace a playlist Hugel">Sin
+                                        parar</a>
+                                </span>
+                            </li>
+                            <li class="list-item">
+                                <span class="ellipsis">
+                                    <a class="link" href="./playlist-mix-hugel.html"
+                                        title="Enlace a playlist Hugel">Naruto openings</a>
+                                </span>
+                            </li>
+                            <li class="list-item">
+                                <span class="ellipsis">
+                                    <a class="link" href="./playlist-mix-hugel.html"
+                                        title="Enlace a playlist Hugel">Boku no pico</a>
+                                </span>
+                            </li>
+                            <li class="list-item">
+                                <span class="ellipsis">
+                                    <a class="link" href="./playlist-mix-hugel.html"
+                                        title="Enlace a playlist Hugel">This is Pokémon</a>
+                                </span>
+                            </li>
+                            <li class="list-item">
+                                <span class="ellipsis">
+                                    <a class="link" href="./playlist-mix-hugel.html" title="Enlace a playlist Hugel">Más
+                                        populares de la semana para ti
+                                        que eres un pro</a>
+                                </span>
+                            </li>
+                            <li class="list-item">
+                                <span class="ellipsis">
+                                    <a class="link" href="./playlist-mix-hugel.html" title="Enlace a playlist Hugel">Mis
+                                        pistas de Shazam</a>
+                                </span>
+                            </li>
+                            <li class="list-item">
+                                <span class="ellipsis">
+                                    <a class="link" href="./playlist-mix-hugel.html"
+                                        title="Enlace a playlist Hugel">Audio Library</a>
+                                </span>
+                            </li>
+                            <li class="list-item">
+                                <span class="ellipsis">
+                                    <a class="link" href="./playlist-mix-hugel.html"
+                                        title="Enlace a playlist Hugel">Amor y otras</a>
+                                </span>
+                            </li>
+                            <li class="list-item">
+                                <span class="ellipsis">
+                                    <a class="link" href="./playlist-mix-hugel.html"
+                                        title="Enlace a playlist Hugel">Latin</a>
+                                </span>
+                            </li>
+                            <li class="list-item">
+                                <span class="ellipsis">
+                                    <a class="link" href="./playlist-mix-hugel.html"
+                                        title="Enlace a playlist Hugel">Pokemon</a>
+                                </span>
+                            </li>
+                            <li class="list-item">
+                                <span class="ellipsis">
+                                    <a class="link" href="./playlist-mix-hugel.html"
+                                        title="Enlace a playlist Hugel">Para cantar</a>
+                                </span>
+                            </li>
+                            <li class="list-item">
+                                <span class="ellipsis">
+                                    <a class="link" href="./playlist-mix-hugel.html"
+                                        title="Enlace a playlist Hugel">Yui</a>
+                                </span>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="layout-main">
+                <div class="page">
+                    <div class="page-background">
+                        <div class="backgroundViolet"></div>
+                    </div>
+                    <div class="sticky">
+                        <div class="page-block">
+                            <header class="header" aria-label="barra superior y menu del usuario">
+                                <div class="navigation">
+                                    <button class="navigation-prev" aria-label="volver" title="volver">
+                                        <i class="icon-arrowLeft" aria-hidden="true"></i>
+                                    </button>
+                                    <button class="navigation-next" disabled aria-label="avanzar" title="avanzar">
+                                        <i class="icon-arrowRight" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                                <form class="search" action="" role="search"
+                                    aria-label="Buscar por artistas, canciones o podcast">
+                                    <i class="icon-search"></i>
+                                    <input type="search" placeholder="Artistas, canciones o podcast">
+                                </form>
+                                <div class="userWidget">
+                                    <div class="userWidget-cover">
+                                        <img src="./images/foto-profesional.jpg" alt="foto del perfin de usuario"
+                                            title="foto del perfin de usuario">
+                                    </div>
+                                    <div class="userWidget-name">
+                                        <span class="ellipsis">Anderson Santamaria</span>
+                                    </div>
+                                    <button class="userWidget-control" aria-label="menu del usuario"
+                                        title="menu del usuario">
+                                        <i class="icon-Vector" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                            </header>
+                        </div>
+                    </div>
+                    <main class="page-block">
+                        <div class="radioPrimavera">
+                            <div class="radioHeader">
+                                <div class="radioHeader-cover">
+                                    <img src="./images/radio-rollito-primavera.jpg"
+                                        alt="Portada de radio Qué rollito primavera"
+                                        title="Portada de radio Qué rollito primavera">
+                                </div>
+                                <div class="radioHeader-details">
+                                    <span class="radioHeader-smallTitle">PLAYLIST</span>
+                                    <h1 class="radioHeader-highTitle">Radio Qué rollito primavera</h1>
+                                    <span class="radioHeader-description">Dani Flow, Tokisha, Yeri Mua, Faron Loveshady,
+                                        Bad
+                                        Bunny
+                                        ...</span>
+                                </div>
+                            </div>
+                            <div class="radioContent">
+                                <button class="buttonIcon is-primary"
+                                    title="Reproducir lista de reproducción Naruto Openings & endings"
+                                    aria-label="Reproducir lista de reproducción Naruto Openings & endings">
+                                    <i class="icon-play" aria-hidden="true"></i>
+                                </button>
+                                <table class="table">
+                                    <thead>
+                                        <tr>
+                                            <th>#</th>
+                                            <th></th>
+                                            <th class="tableTitle">TÍTULO</th>
+                                            <th class="tableArtist">ARTISTA</th>
+                                            <th class="tableAlbum">ÁLBUM</th>
+                                            <th class="tableCalendar"><i class="icon-calendar"></i></th>
+                                            <th class="tableClock"><i class="icon-clock"></i></th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td class="number">1</td>
+                                            <td class="image">
+                                                <img src="./images/dani-flow.jpg" alt="Poster del Album de Dani Flow"
+                                                    title="Poster del album de Dani Flow">
+                                            </td>
+                                            <td class="title">
+                                                <span class="table-subtitleTop">Antes Que El Mundo Se Acabe</span>
+                                                <span class="table-subtitleBottom">Residente</span>
+                                            </td>
+                                            <td class="artist">Residente</td>
+                                            <td class="album">Single</td>
+                                            <td class="calendar">2020-05-14</td>
+                                            <td class="clock">4:09</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="number">2</td>
+                                            <td class="image">
+                                                <img src="./images/dani-flow.jpg" alt="Poster del Album de Dani Flow"
+                                                    title="Poster del album de Dani Flow">
+                                            </td>
+                                            <td class="title">
+                                                <span class="table-subtitleTop">Bellacoso</span>
+                                                <span class="table-subtitleBottom">Residente</span>
+                                            </td>
+                                            <td class="artist">Residente</td>
+                                            <td class="album">Single</td>
+                                            <td class="calendar">2019-25-07</td>
+                                            <td class="clock">4:17</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="number">3</td>
+                                            <td class="image">
+                                                <img src="./images/dani-flow.jpg" alt="Poster del Album de Dani Flow"
+                                                    title="Poster del album de Dani Flow">
+                                            </td>
+                                            <td class="title">
+                                                <span class="table-subtitleTop">Guerra</span>
+                                                <span class="table-subtitleBottom">Residente</span>
+                                            </td>
+                                            <td class="artist">Residente</td>
+                                            <td class="album">Single</td>
+                                            <td class="calendar">2017-03-31</td>
+                                            <td class="clock">5:34</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="number">4</td>
+                                            <td class="image">
+                                                <img src="./images/dani-flow.jpg" alt="Poster del Album de Dani Flow"
+                                                    title="Poster del album de Dani Flow">
+                                            </td>
+                                            <td class="title">
+                                                <span class="table-subtitleTop">Pecador</span>
+                                                <span class="table-subtitleBottom">Residente</span>
+                                            </td>
+                                            <td class="artist">Residente</td>
+                                            <td class="album">Single</td>
+                                            <td class="calendar">2019-10-31</td>
+                                            <td class="clock">4:54</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="number">5</td>
+                                            <td class="image">
+                                                <img src="./images/dani-flow.jpg" alt="Poster del Album de Dani Flow"
+                                                    title="Poster del album de Dani Flow">
+                                            </td>
+                                            <td class="title">
+                                                <span class="table-subtitleTop">Rap Bruto</span>
+                                                <span class="table-subtitleBottom">Residente</span>
+                                            </td>
+                                            <td class="artist">Residente</td>
+                                            <td class="album">Single</td>
+                                            <td class="calendar">2018-10-04</td>
+                                            <td class="clock">6:01</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="number">6</td>
+                                            <td class="image">
+                                                <img src="./images/dani-flow.jpg" alt="Poster del Album de Dani Flow"
+                                                    title="Poster del album de Dani Flow">
+                                            </td>
+                                            <td class="title">
+                                                <span class="table-subtitleTop">Sexo</span>
+                                                <span class="table-subtitleBottom">Residente</span>
+                                            </td>
+                                            <td class="artist">Residente</td>
+                                            <td class="album">Single</td>
+                                            <td class="calendar">2018-04-13</td>
+                                            <td class="clock">3:29</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="number">7</td>
+                                            <td class="image">
+                                                <img src="./images/dani-flow.jpg" alt="Poster del Album de Dani Flow"
+                                                    title="Poster del album de Dani Flow">
+                                            </td>
+                                            <td class="title">
+                                                <span class="table-subtitleTop">This is Not America</span>
+                                                <span class="table-subtitleBottom">Residente</span>
+                                            </td>
+                                            <td class="artist">Residente</td>
+                                            <td class="album">Single</td>
+                                            <td class="calendar">2022-03-17</td>
+                                            <td class="clock">3:51</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="number">8</td>
+                                            <td class="image">
+                                                <img src="./images/dani-flow.jpg" alt="Poster del Album de Dani Flow"
+                                                    title="Poster del album de Dani Flow">
+                                            </td>
+                                            <td class="title">
+                                                <span class="table-subtitleTop">Flow HP</span>
+                                                <span class="table-subtitleBottom">Residente</span>
+                                            </td>
+                                            <td class="artist">Residente</td>
+                                            <td class="album">Single</td>
+                                            <td class="calendar">2021-09-23</td>
+                                            <td class="clock">4:08</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="number">9</td>
+                                            <td class="image">
+                                                <img src="./images/dani-flow.jpg" alt="Poster del Album de Dani Flow"
+                                                    title="Poster del album de Dani Flow">
+                                            </td>
+                                            <td class="title">
+                                                <span class="table-subtitleTop">René</span>
+                                                <span class="table-subtitleBottom">Residente</span>
+                                            </td>
+                                            <td class="artist">Residente</td>
+                                            <td class="album">Single</td>
+                                            <td class="calendar">2020-02-27</td>
+                                            <td class="clock">7:37</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </main>
+                </div>
+            </div>
+        </div>
+        <div class="layout-block">
+            <footer class="layout-bottom">
+                <div class="player">
+                    <div class="player-nowPlaying">
+                        <div class="nowPlaying">
+                            <div class="nowPlaying-cover">
+                                <img src="./images/grand-escape.png"
+                                    alt="Portada de Grand Escape de RADWIMPS, Toko Miura"
+                                    title="Portada de Grand Escape de RADWIMPS, Toko Miura">
+                            </div>
+                            <div class="nowPlaying-details">
+                                <div class="nowPlaying-description">
+                                    <a class="nowPlaying-title" href="radio.html"
+                                        title="Enlace a radio Qué rollito primavera"> Grand Escape (feat. Tokio
+                                        Miura)</a>
+                                    <a class="nowPlaying-artist" href="playlist-mix-hugel.html"
+                                        title="Enlace a radio playlist Hugel">RADWIMPS, Toko Miura</a>
+                                </div>
+                                <div class="nowPlaying-actions">
+                                    <button class="player-control" role="switch" aria-checked="false"
+                                        aria-label="Guardar en tu biblioteca" title="Guardar en tu biblioteca">
+                                        <i class="icon-heart" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="player-playerControls">
+                        <div class="playerControls">
+                            <div class="playerControls-buttons" aria-label="Controles de reproduccion">
+                                <button class="buttonIcon" aria-label="Anterior" title="Anterior">
+                                    <i class="icon-prev" aria-hidden="true"></i>
+                                </button>
+                                <button class="buttonIcon is-white" aria-label="Reproducir" title="Reproducir">
+                                    <i class="icon-play" aria-hidden="true"></i>
+                                </button>
+                                <button class="buttonIcon" aria-label="Siguiente" title="Siguiente">
+                                    <i class="icon-next" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                            <div class="playerPlayback">
+                                <span class="playerPlayback-progressTime">0:40</span>
+                                <div class="playerPlayback-slider">
+                                    <div class="slider">
+                                        <div class="slider-progress">
+                                            <button class="slider-button"
+                                                aria-label="Controlar el progreso de la reproducción"></button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <span class="playerPlayback-progressTime">2:16</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="player-playerVolume">
+                        <div class="playerVolume">
+                            <button class="player-control" aria-label="Silenciar" aria-describedby="volumen-icon">
+                                <i class="icon-volumeUp" id="volumen-icon" role="presentation"
+                                    aria-label="Volumen alto"></i>
+                            </button>
+                            <div class="playerVolume-slider">
+                                <div class="slider">
+                                    <div class="slider-progress">
+                                        <button class="slider-button"
+                                            aria-label="Controlar intensidad del volúmen"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+</body>
+
+</html>

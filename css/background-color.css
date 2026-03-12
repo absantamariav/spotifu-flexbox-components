@@ -1,0 +1,6 @@
+.page-background .backgroundViolet {
+    display: block;
+    inline-size: calc(100vw - var(--sidebarInlineSize) - .5rem);
+    block-size: calc(100vh - var(--bottomSize));
+    background: rgb(65, 99, 123);
+}

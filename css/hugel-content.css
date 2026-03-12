@@ -5,6 +5,7 @@
 
 .table {
     width: 100%;
+    min-inline-size: var(--minInlineSize);
 }
 
 .table th {
@@ -25,20 +26,20 @@
     color: var(--white);
 }
 
-.table td:nth-child(3) {
+.table .title {
     inline-size: 20.18rem;
 }
 
-.table td:nth-child(4),
-.table td:nth-child(5) {
+.table .artist,
+.table .album {
     inline-size: 17.125rem;
 }
 
-.table td:nth-child(6) {
+.table .calendar {
     inline-size: 5.75rem;
 }
 
-.table td:nth-child(7) {
+.table .clock {
     inline-size: 3rem;
 }
 

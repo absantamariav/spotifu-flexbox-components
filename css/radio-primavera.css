@@ -1,0 +1,6 @@
+@import 'radio-header.css';
+@import 'radio-content.css';
+
+.radioPrimavera {
+    inline-size: calc(100vw - var(--sidebarInlineSize) - 4.5rem);
+}

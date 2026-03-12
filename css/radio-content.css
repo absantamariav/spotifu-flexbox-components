@@ -1,0 +1,75 @@
+.radioContent .buttonIcon {
+    inline-size: 3.5rem;
+    block-size: 3.5rem;
+    margin-block-start: 1.5rem;
+    margin-block-end: 1rem;
+}
+
+.radioContent .buttonIcon i {
+    font-size: 1rem;
+}
+
+.radioContent .table td,
+.radioContent .table th {
+    font: var(--baseFont);
+    color: var(--white);
+}
+
+/* BORDE ENTRE EL ENCABEZADO Y EL CUERPO DE LA TABLA */
+
+.radioContent .table tbody tr:nth-child(1) {
+    border-top: 1px solid var(--gray20);
+}
+
+.radioContent .table tbody tr:nth-child(1) td {
+    padding-block-start: 1rem;
+}
+
+/* ENCABEZADO DE LA TABLA */
+
+.radioContent .table {
+    border-collapse: collapse;
+}
+
+.radioContent .table th {
+    block-size: 2.5rem;
+    text-align: left;
+}
+
+.radioContent .table th:nth-child(1) {
+    text-align: center;
+    font: var(--baseFont);
+}
+
+/* IMAGEN DE LE SEGUNDA COLUMNA*/
+
+.radioContent .table .image {
+    block-size: 3.5rem;
+    padding-inline-end: .5rem;
+}
+
+.radioContent .table img {
+    inline-size: 2.5rem;
+    block-size: 2.5rem;
+    vertical-align: middle;
+}
+
+/* CUERPO DE LA TABLA */
+
+.radioContent .table td {
+    block-size: 3.5rem;
+}
+
+.radioContent .table .number {
+    text-align: center;
+    font: var(--baseFont);
+}
+
+.radioContent .table .table-subtitleTop {
+    display: block;
+}
+
+.radioContent .table .table-subtitleBottom {
+    font: var(--samll);
+    color: var(--gray20);
+}

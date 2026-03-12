@@ -5,7 +5,7 @@
     border-radius: 50%;
     border: none;
     cursor: pointer;
-    color: var(--gray10);
+    color: var(--white);
 }
 
 .buttonIcon.is-white {

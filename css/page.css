@@ -8,6 +8,7 @@
 @import './page-background.css';
 @import './filter.css';
 @import './table-button.css';
+@import './radio-primavera.css';
 
 .page {
     padding-inline-start: 2rem;
